@@ -16,10 +16,6 @@ jobs:
     name: Frontend CI
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: frontend
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -36,4 +32,4 @@ jobs:
         run: npm run build
 
       - name: Success
-        run: echo "Frontend build completed successfully!"
+        run: echo "Bus Navigator Frontend built successfully!"
